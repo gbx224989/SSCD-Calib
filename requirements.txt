@@ -1,0 +1,6 @@
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0
+pillow>=9.5.0
+# Optional for CLIP-based models: pip install git+https://github.com/openai/CLIP.git
+# Optional for CLIP-PCF Mamba layers: pip install mamba-ssm>=2.2.0
