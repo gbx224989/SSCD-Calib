@@ -1,9 +1,3 @@
-# Decision Calibration for Scene-Level Semantic Change Detection
-
-Official PyTorch implementation for *"Decision Calibration for Scene-Level Semantic Change Detection"* (IEEE GRSL, 2026), providing retraining-free matrix calibration decoders (`calibration/`), `CLIP-PCF` and reference models (`models/`), and training/evaluation scripts.
-
-![Overview](assets/overview.png)
-
 ## Requirements
 
 - Python 3.10, PyTorch >= 2.1
