@@ -25,10 +25,3 @@ python train.py --dataset mtsccd --data_root /path/to/MtSCCD_LUCD --model clip_p
 python eval_calibration.py --val_npz ./runs/val_scores.npz --test_npz ./runs/test_a_scores.npz --num_classes 10
 ```
 
-**3. Standalone calibration API:**
-```python
-from calibration import fit_calibration, apply_calibration
-
-res = fit_calibration("two_stage_softmax", val_scores, val_t1, val_t2, num_classes=10, split_name="val")
-preds = apply_calibration(test_scores, res, num_classes=10)
-```
